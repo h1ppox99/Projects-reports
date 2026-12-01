@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Hippolyte Wallaert</title>
+      <link>https://h1ppox99.github.io/Projects-reports/black-box-two-stage-optimization</link>
+      <description>Last 10 notes on Hippolyte Wallaert</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Optimizing a decision whose consequences you can only query</title>
+    <link>https://h1ppox99.github.io/Projects-reports/black-box-two-stage-optimization/</link>
+    <guid>https://h1ppox99.github.io/Projects-reports/black-box-two-stage-optimization/</guid>
+    <description><![CDATA[ Exact cutting planes for two-stage linear programs whose downstream cost is hidden, from my research internship at MIT. ]]></description>
+    <pubDate>Sun, 22 Nov 2026 08:00:00 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
